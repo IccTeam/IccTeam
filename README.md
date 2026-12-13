@@ -40,7 +40,7 @@ Building tools, exploring technology, and developing solutions for digital inves
 
 ## About Me
 
-I'm OwlBird05, an Indonesian developer and cybersecurity enthusiast with an interest in programming, OSINT, and digital investigation.
+I'm OwlBird05 Alias Abid .Z, an Indonesian developer and cybersecurity enthusiast with an interest in programming, OSINT, and digital investigation.
 
 I'm the founder and developer of **Intelligence Cyber Community (IccTeam)**, where I work on developing software tools and sharing knowledge related to technology and digital investigation.
 
