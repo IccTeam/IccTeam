@@ -3,17 +3,17 @@
 
 # Welcome to Intelligence Cyber Community (IccTeam)
 
-We are a passionate group of cybersecurity enthusiasts and developers founded and led by **Abid .Z, widely known as OwlBird05 (Mr. OwlBird05).**
+A community of cybersecurity enthusiasts and developers focused on software development, Open-Source Intelligence (OSINT), and digital investigation.
 
-**OwlBird05 is the official developer identity and personal alias of Abid .Z.** Both names refer to the exact same individual — the founder, lead developer, and driving force behind Intelligence Cyber Community (IccTeam).
+Founded by **OwlBird05 (Abid .Z)**, IccTeam focuses on developing tools and sharing knowledge in technology and digital research.
 
-Our mission is to build powerful and ethical tools for investigation and OSINT (Open Source Intelligence) operations.
+Our goal is to build useful tools and encourage responsible exploration of publicly available information.
 
-### Our Highlighted Project
+### Highlighted Project
 
 **[OwlTrack](https://github.com/IccTeam/OwlTrack)**
 
-A powerful phone number investigation tool that uses up to 5 different scanning methods to gather publicly available information.
+An OSINT toolkit for phone number research and digital information gathering, utilizing multiple scanning methods.
 
 ---
 
@@ -34,19 +34,14 @@ A powerful phone number investigation tool that uses up to 5 different scanning 
 
 # OWLBIRD05
 
-### Abid .Z
+**Developer | Programmer | OSINT Researcher | Digital Investigator**
 
-**Developer | Programmer | Founder of IccTeam**
-
-### OWLBIRD05 = ABID .Z
-
-**One Identity, One Developer, One Vision.**
-
-Building tools, exploring technology, and developing solutions for digital investigation and OSINT.
+Founder of Intelligence Cyber Community (IccTeam)
 
 <img src="https://img.shields.io/badge/Python-Developer-blue?style=flat-square&logo=python" />
 <img src="https://img.shields.io/badge/OSINT-Research-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/Cybersecurity-Enthusiast-darkgreen?style=flat-square" />
+<img src="https://img.shields.io/badge/Digital-Investigation-darkblue?style=flat-square" />
+<img src="https://img.shields.io/badge/Cybersecurity-Research-darkgreen?style=flat-square" />
 
 </div>
 
@@ -54,73 +49,47 @@ Building tools, exploring technology, and developing solutions for digital inves
 
 ## About Me
 
-### Who Is OwlBird05?
+Abid .Z, known as **OwlBird05**, is an Indonesian developer with interests in software development, OSINT, and digital investigation.
 
-**My name is Abid .Z, publicly and professionally known as OwlBird05 (Mr. OwlBird05).**
+My work mainly involves developing investigation tools, researching publicly available information, digital footprint analysis, and exploring different approaches to information gathering and verification.
 
-To make this absolutely clear: **OwlBird05 and Abid .Z are the same person.**
+## Fields
 
-OwlBird05 is not a separate individual, different developer, or another identity behind these projects. It is the personal alias and developer identity used by Abid .Z across GitHub, software development, and the cybersecurity community.
+- **OSINT:** Open-source research, information gathering, data correlation, and digital footprint analysis.
+- **Digital Investigation:** Phone number research, identity research, information verification, and digital data analysis.
+- **Cybersecurity:** Cyber intelligence, security research, and digital technology exploration.
+- **Development:** Python, JavaScript, Node.js, API integration, and automation.
 
-I am an Indonesian developer and cybersecurity enthusiast with a strong interest in programming, OSINT, and digital investigation.
-
-I am the **Founder, Creator, and Lead Developer of Intelligence Cyber Community (IccTeam)**, an initiative focused on developing software tools, conducting OSINT research, and sharing technical knowledge related to technology and digital investigation.
-
-All projects published under the OwlBird05 identity represent my development work, technical interests, and contributions to the IccTeam ecosystem.
-
-### Identity & Profile
-
-| Information | Details |
-|---|---|
-| Personal Name | **Abid .Z** |
-| Developer Alias | **OwlBird05** |
-| Known As | Mr. OwlBird05 |
-| Identity Confirmation | **Abid .Z = OwlBird05** |
-| Nationality | Indonesian |
-| Profession | Developer & Programmer |
-| Organization | Intelligence Cyber Community (IccTeam) |
-| Position | Founder & Lead Developer |
-
-### Primary Focus
-
-- Python development and software engineering.
-- OSINT tools and public information research.
-- Digital investigation and cybersecurity learning.
-- Software architecture and project development.
-- Community collaboration and open-source development.
-
-## Projects & Development
+## Projects
 
 | Project | Description |
 |---|---|
 | [OwlTrack](https://github.com/IccTeam/OwlTrack) | OSINT and digital investigation toolkit. |
-| [OwlTrack Pro](https://github.com/IccTeam/OwlTrack-Pro) | Extended version of the OwlTrack project. |
+| [OwlTrack Pro](https://github.com/IccTeam/OwlTrack-Pro) | Extended version of OwlTrack. |
 | [Owl-sint](https://github.com/IccTeam/Owl-sint) | Python-based OSINT toolkit. |
 
 ## Organization
 
-### Intelligence Cyber Community (IccTeam)
+**Intelligence Cyber Community (IccTeam)**
 
-Founded and led by **Abid .Z (OwlBird05)**.
+A community focused on software development, OSINT research, digital investigation, and responsible technology sharing.
 
-IccTeam is a community focused on software development, OSINT research, digital investigation, and responsible technology sharing.
-
-**Founder:** Abid .Z  
-**Developer Identity:** OwlBird05  
-**Role:** Founder & Lead Developer
+**Founder:** OwlBird05 (Abid .Z)
 
 [Visit IccTeam GitHub](https://github.com/IccTeam)
 
 ## Technical Interests
 
-- Python Programming
-- Open Source Development
 - Open-Source Intelligence (OSINT)
-- Cybersecurity Fundamentals
 - Digital Investigation
+- Cyber Intelligence
+- Digital Footprint Analysis
+- Python Programming
+- JavaScript & Node.js
+- Cybersecurity
 - Artificial Intelligence
 
-## Connect With Me
+## Connect
 
 - Telegram: [@OwlBird05](https://t.me/owlbird05)
 - GitHub Organization: [IccTeam](https://github.com/IccTeam)
@@ -130,20 +99,10 @@ IccTeam is a community focused on software development, OSINT research, digital 
 
 <div align="center">
 
-# ABID .Z — OWLBIRD05
+**OWLBIRD05 — ABID .Z**
 
-**Founder • Developer • Programmer • Researcher**
+Developer • OSINT Researcher • Digital Investigator
 
-### OFFICIAL IDENTITY STATEMENT
-
-**OwlBird05 is Abid .Z. Abid .Z is OwlBird05.**
-
-The name OwlBird05 represents the personal developer identity of Abid .Z, the founder and lead developer of Intelligence Cyber Community (IccTeam).
-
-**One Person Behind the Identity. One Vision Behind the Projects.**
-
-**Build • Research • Develop • Collaborate**
-
-*We track ethically, we build responsibly, we share for awareness.*
+*Research • Develop • Collaborate*
 
 </div>
